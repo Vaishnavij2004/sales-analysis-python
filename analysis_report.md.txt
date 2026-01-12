@@ -1,0 +1,53 @@
+# Sales Data Analysis Report
+
+## Project Overview
+This project focuses on analyzing a simple sales dataset using Python and the Pandas library.
+The goal is to extract useful insights such as total sales, best-selling product, and basic statistics.
+
+---
+
+## Dataset Description
+- File Name: sales_data.csv
+- Number of Rows: 100
+- Number of Columns: 5
+- Data Type: Sales records containing product-wise sales information
+
+---
+
+## Tools and Technologies Used
+- Python
+- Pandas Library
+
+---
+
+## Data Analysis Steps
+
+### 1. Loading the Dataset
+The dataset was loaded using the Pandas `read_csv()` function.
+
+### 2. Data Exploration
+Basic information such as number of rows, columns, and data types was checked to understand the dataset structure.
+
+### 3. Data Cleaning
+Missing values were handled using appropriate Pandas methods to ensure accurate calculations.
+
+### 4. Data Analysis
+The following metrics were calculated:
+- Total Sales
+- Average Sales
+- Highest Sales
+- Lowest Sales
+- Best-Selling Product
+
+---
+
+## Key Findings
+- The total sales value was calculated successfully.
+- The best-selling product was identified based on total sales.
+- Basic statistical insights helped understand sales distribution.
+
+---
+
+## Conclusion
+This analysis helped in understanding how real-world sales data can be processed and analyzed using Python.
+The project provided hands-on experience with Pandas and basic data analysis techniques.
